@@ -26,6 +26,22 @@ An end-to-end business intelligence project examining product performance, reven
 
 [View Project](https://github.com/shofasobadiah/Candy-Distribution-Analysis)
 
+### 2. TechNova – Sales Performance & Profitability Analysis
+
+An end-to-end business intelligence project investigating whether the products generating the highest revenue are also the biggest profit contributors. The analysis evaluates product performance, revenue contribution, gross profit, and profit margins to identify business opportunities and support data-driven decisions.
+
+**Tools:** Microsoft Excel, Power Query, Power BI, DAX
+
+**Key Focus Areas:**
+- Product and category revenue analysis.
+- Gross profit and profit margin evaluation.
+- Revenue versus profitability comparison.
+- Identification of high-performing products and categories.
+- Interactive Power BI dashboard development.
+
+**Key Business Question:** Are our biggest revenue-generating products also our biggest profit generators?
+
+[View Project on GitHub](https://github.com/shofasobadiah/TechNova-Sales-Performance-Analysis)
 ---
 
 ## What I Do
