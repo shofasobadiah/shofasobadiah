@@ -34,11 +34,11 @@ An end-to-end business intelligence project analysing product revenue, gross pro
 
 [View Project](https://github.com/shofasobadiah/TechNova-Sales-Performance-Analysis) 
 
-### 3. Pizza Sales & Profitability Analysis
+### 3. Pizza Sales Performance Analysis
 
-An end-to-end business intelligence project analysing pizza sales performance, revenue contribution, product profitability, and profit margins to identify top-performing products and support data-driven business decisions.
+An end-to-end business intelligence project analysing pizza sales, product performance, revenue contribution, customer ordering patterns, and demand trends to support inventory planning and data-driven business decisions.
 
-**Tools:** Power BI, Power Query, DAX
+**Tools:** Microsoft Excel, Power BI, Power Query, DAX
 
 [View Project](https://github.com/shofasobadiah/Pizza-Sales-Performance-Analysis)
 
