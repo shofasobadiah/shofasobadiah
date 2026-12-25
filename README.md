@@ -40,7 +40,7 @@ An end-to-end business intelligence project analysing pizza sales performance, r
 
 **Tools:** Power BI, Power Query, DAX
 
-[View Project](YOUR_PIZZA_GITHUB_REPOSITORY_LINK)
+[View Project](https://github.com/shofasobadiah/Pizza-Sales-Performance-Analysis)
 
 ---
 
